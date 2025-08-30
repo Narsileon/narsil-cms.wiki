@@ -1,8 +1,8 @@
-* Apply filters
-* Build dynamic validation
+* Handles relationships in revision
+
+* Complete filters
 * Find better solutions for breadcrumbs
 * Find better solutions for menus
-* Handles relationships in revision
 
 * Add relationships between entities
 * Update GraphQL with relationships
